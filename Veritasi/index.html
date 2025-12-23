@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veritasi – Neutral News</title>
+
+    <!-- Favicon / logo -->
+    <link rel="icon" type="image/png" href="LogoC.png">
+
+    <!-- Georgian-friendly font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <img src="LogoC.png" class="nav-logo" alt="Veritasi Logo">
+
+        <!-- Language switch with flags -->
+        <button id="langSwitch" class="lang-btn">
+            <img src="./gb flag.png" class="flag" id="flagEN" alt="English">
+            <img src="./ge flag.png" class="flag" id="flagKA" alt="Georgian">
+        </button>
+    </nav>
+
+    <!-- LANDING PAGE -->
+    <section class="landing" id="landing">
+        <img src="LogoC.png" class="logo" alt="Veritasi Logo">
+        <h1>Veritasi</h1>
+        <p>Neutral. Filtered. Clear News.</p>
+    </section>
+
+    <!-- MAIN LAYOUT -->
+    <div id="app" class="layout hidden">
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <h2 class="side-title">Filters</h2>
+
+            <button class="filter-btn" data-category="all">All News</button>
+            <button class="filter-btn" data-category="politics">Politics</button>
+            <button class="filter-btn" data-category="economy">Economy</button>
+            <button class="filter-btn" data-category="social">Social</button>
+            <button class="filter-btn" data-category="tech">Tech</button>
+
+            <div class="toggle-wrap">
+                <button id="darkToggle" class="dark-btn">Toggle Dark Mode</button>
+            </div>
+        </aside>
+
+        <!-- CENTER FEED -->
+        <main class="feed">
+            <input
+                id="searchInput"
+                type="text"
+                placeholder="Search news..."
+                class="search"
+            />
+            <div id="news-list"></div>
+        </main>
+
+        <!-- RIGHT SIDEBAR -->
+        <aside class="right">
+            <div class="trending-box">
+                <h3>Today's Topic</h3>
+                <div id="todays-topic"></div>
+            </div>
+
+            <div class="trending-box">
+                <h3>Trending Tags</h3>
+                <div id="trending-tags"></div>
+            </div>
+
+            <div class="trending-box">
+                <h3>Trending Categories</h3>
+                <div id="trending-categories"></div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
